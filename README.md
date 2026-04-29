@@ -122,15 +122,6 @@ View overview statistics including total events, guests, bookings, and RSVP stat
 
 This project is created for educational purposes as part of a DBMS project demonstration.
 # Nexus-Event-Planner
-# Nexus-Event-Planner
-# Nexus-Event-Planner
-# Event-Planner
 # Event-Planner
 # Event-Planner-System
-# Event-Planner-System
-# Event-Planner
-# Event-Planner
-# Event-Planner
-# Event-Planner
-# Event-Planner
-# Event-Planner
+
